@@ -30,9 +30,9 @@ date: '2025-03-29T00:00:00Z'
 # summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
 
 tags:
-  - Auditory feedback perturbation
-  - Temporal feedback
-  - Online control
+  - Temporal auditory feedback perturbation
+  - Speech timing
+  - Motor control
   
 
 # Display this page in the Featured widget?
@@ -74,13 +74,9 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 ---
-<!-- 
-<sup> - <strong>Fengyue Zhao</strong>, Sam Tilsen. Syllable Position Prominence in Unsupervised Neural Network Segment Categorization. LabPhon 19. June 27 - 29 2024. Hanyang University, Seoul, South Korea. </sup> -->
 
-Temporal feedback perturbation (TFP) studies show that speakers can learn compensatory responses when the timing of the perturbation is predictable, and that phonological factors such as stress and segment identity can modulate the response. This study investigates whether similar response patterns occur when the timing of TFP relative to an utterance cannot be anticipated, which we refer to as **unpredictable temporal feedback perturbation (UTFP).**
+This study investigates the online response of the speech motor control system to temporally perturbed auditory feedback using a novel **Unpredictable Temporal Feedback Perturbation (UTFP)** paradigm. Unlike Adaptive Temporal Feedback Perturbation (ATFP), in which predictable perturbations induce adaptation over repeated trials, UTFP applies brief temporal perturbations at random times on random trials to isolate the immediate, online response of the system. 
 
-We applied subtle TFPs at random times within a phrase “I saw papa yesterday”, where “papa” was pronounced with either a strong-weak or weak-strong stress pattern. Seventeen native English speakers produced 280 utterances each, with perturbations occurring in 80% of trials. Each perturbation lasted 198 ms, with the first half slowed (rate = 0.56) and the second half sped up (rate = 5), consistent with previous studies. Crucially, unlike standard TFP, the timing of the perturbation was distributed randomly and approximately uniformly across the entire utterance, rather than targeting a specific segmental event. 
+Perturbations were applied within productions of the phrase “I saw papa yesterday,” where papa had either a strong–weak (PApa) or weak–strong (paPA) stress pattern. We examined effects of the perturbation on segmental duration and local relative speech rate in the target words PApa and paPA. 
 
-Results revealed a response profile distinct from standard predictable TFP: (a) responses consistently resulted in lengthening, rather than shortening; (b) responses effects were largest 500 ms after perturbation onset, substantially later than those of compensatory responses to predictable TFP. Phonological modulation patterns resembled those in standard TFP experiments, with vowels exhibiting larger effects than consonants and larger effects in stressed syllables than unstressed ones. 
-
-These findings suggest that the speech motor control feedback system responds to TFP differently when perturbations are unpredictable, and yet is influenced by similar phonological factors.
+Our results show that, in contrast to ATFP responses, UTFP responses are delayed, manifesting as a transient slowing of speech approximately 300–600 ms after the perturbation. Moreover, the response effect is always lengthening, rather than being compensatory, as observed in ATFP. This suggests that the UTFP response is driven by a generic sensory mismatch detection mechanism, not a mismatch correction system. Similar to ATFP responses, we found that UTFP response magnitudes are modulated by phonological structure, being larger in vowels than consonants, in stressed than unstressed syllables, and in word-final than word-initial syllables. Substantial interspeaker variation in the timecourse of UTFP responses was correlated with speech rate, suggesting a relation between rate of speech and attention to sensory feedback.
