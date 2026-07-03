@@ -28,6 +28,8 @@ profiles:
     url: https://github.com/zhaofylisa
   - icon: academicons/orcid
     url: https://orcid.org/0000-0002-4357-8342
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=X5q0lv8AAAAJ
 
 # # Education
 # education:
@@ -100,4 +102,4 @@ I am part of the
 <a href="https://c-psyd.github.io/" style="color: #AEDCF0;"target="_blank" rel="noopener">Computational Psycholinguistics Discussions research group</a>.
 </span>
 
-<p align="right" style="color: #F8F8F2;"><i>Updated May 2026</i></p>
+<p align="right" style="color: #F8F8F2;"><i>Updated June 2026</i></p>
