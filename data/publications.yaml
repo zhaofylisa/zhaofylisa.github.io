@@ -1,0 +1,109 @@
+# Publications & presentations, rendered on /publications/ by layouts/shortcodes/publications.html
+#
+# Each section has a heading and a list of entries (newest first; order here = order on the page).
+# Entry fields:
+#   year:     shown in the left column
+#   authors:  "Fengyue Lisa Zhao" is bolded automatically
+#   title:
+#   venue:    journal / proceedings / conference, location, dates
+#   talk:     true  -> adds "(Talk)"
+#   doi:      DOI only (no https://doi.org/) -> [pub page] button
+#   url:      publisher page if there is no DOI -> [pub page] button
+#   preprint: link or site path (e.g. /uploads/DL/DL.pdf) -> [preprint] button
+#   project:  project folder name under content/project/ -> [project] button
+
+sections:
+  - heading: Peer-reviewed publications
+    entries:
+      - year: 2026
+        authors: Fengyue Lisa Zhao & Sam Tilsen
+        title: Unpredictable temporal feedback perturbation dissociates mismatch detection from correction
+        venue: "*Journal of Phonetics*, 118, 101519"
+        doi: 10.1016/j.wocn.2026.101519
+        project: TFP
+
+      - year: 2026
+        authors: Youngdong Cho, Fengyue Lisa Zhao, & Chloe Dokyung Kwon
+        title: The prosody of English since-when questions
+        venue: "*Proceedings of Speech Prosody 2026*, 564–568"
+        doi: 10.21437/SpeechProsody.2026-114
+        preprint: /uploads/sinceWhen/Cho_Zhao_Kwon_2026_SpeechProsody.pdf
+        project: sinceWhen
+
+      - year: 2025
+        authors: Fengyue Lisa Zhao & Jennifer Kuo
+        title: The role of contextual variation in learning Cantonese tones from naturalistic speech
+        venue: "*Proceedings of Interspeech 2025*, 4453–4457"
+        doi: 10.21437/Interspeech.2025-1876
+        preprint: /uploads/DL/DL.pdf
+        project: DL
+
+  - heading: Peer-reviewed conference presentations
+    entries:
+      - year: 2026
+        authors: Fengyue Lisa Zhao, Sam Tilsen, & Mark Tiede
+        title: Laryngeal elevation in native and non-native lexical tone production
+        venue: 20th Conference on Laboratory Phonology (LabPhon 20), Montréal, Canada. June 26–28, 2026
+        project: ultrasoundTones
+
+      - year: 2026
+        authors: Youngdong Cho, Fengyue Lisa Zhao, & Chloe Dokyung Kwon
+        title: The role of prosody in distinguishing meaning in English since-when questions
+        venue: 20th Conference on Laboratory Phonology (LabPhon 20), Montréal, Canada. June 26–28, 2026
+        project: sinceWhen
+
+      - year: 2026
+        authors: Mark Tiede, D. H. Whalen, Laura Koenig, Fengyue Lisa Zhao, & Sam Tilsen
+        title: Ventricular abduction observed using transverse ultrasound of the larynx
+        venue: 20th Conference on Laboratory Phonology (LabPhon 20), Montréal, Canada. June 26–28, 2026
+
+      - year: 2026
+        authors: Fengyue Lisa Zhao, Sam Tilsen, & Mark Tiede
+        title: Laryngeal elevation in native and non-native lexical tone production
+        venue: 190th Meeting of the Acoustical Society of America, Philadelphia, PA. May 11–15, 2026
+        project: ultrasoundTones
+
+      - year: 2026
+        authors: Mark Tiede, D. H. Whalen, Laura Koenig, Fengyue Lisa Zhao, & Sam Tilsen
+        title: Laryngeal devoicing gestures observed using transverse-oriented ultrasound
+        venue: 190th Meeting of the Acoustical Society of America, Philadelphia, PA. May 11–15, 2026
+
+      - year: 2026
+        authors: Chloe Dokyung Kwon & Fengyue Lisa Zhao
+        title: "Temporal localization of morphologically conditioned stop categories in Korean: A computational approach"
+        venue: 190th Meeting of the Acoustical Society of America, Philadelphia, PA. May 11–15, 2026
+        talk: true
+        project: koreanStops
+
+      - year: 2025
+        authors: Fengyue Lisa Zhao & Jennifer Kuo
+        title: The role of contextual variation in learning Cantonese tones from naturalistic speech
+        venue: Interspeech 2025, Rotterdam, the Netherlands. August 17–21, 2025
+        talk: true
+        project: DL
+
+      - year: 2025
+        authors: Fengyue Lisa Zhao & Sam Tilsen
+        title: Unpredictable temporal auditory feedback perturbation induces lengthening, not compensation
+        venue: 5th Biennial Boston Speech Motor Control Symposium (BSMCS ’25), Boston, MA. June 12–13, 2025
+        talk: true
+        project: TFP
+
+      - year: 2025
+        authors: Fengyue Lisa Zhao & Jennifer Kuo
+        title: "Distributional learning across contexts: Learning Cantonese tones in naturalistic speech"
+        venue: 3rd International Conference on Tone and Intonation (TAI 2025), Ludwig-Maximilians-Universität München, Germany. May 16–18, 2025
+        talk: true
+        project: DL
+
+      - year: 2024
+        authors: Fengyue Lisa Zhao & Sam Tilsen
+        title: Syllable position prominence in unsupervised neural network segment categorization
+        venue: 19th Conference on Laboratory Phonology (LabPhon 19), Hanyang University, Seoul, Korea. June 27–29, 2024
+        project: NN
+
+      - year: 2023
+        authors: Fengyue Lisa Zhao, Brian Dillon, & Ming Xiang
+        title: "Probabilistic listener: A case of Chinese Mandarin reflexive ziji ambiguity resolution"
+        venue: 36th Annual Conference on Human Sentence Processing (HSP 36), University of Pittsburgh, Pittsburgh, PA. March 9–11, 2023
+        project: RSA

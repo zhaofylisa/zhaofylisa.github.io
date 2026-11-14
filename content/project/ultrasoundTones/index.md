@@ -30,7 +30,12 @@ publication: In *LabPhon 20* & *ASA*
 # Summary. An optional shortened abstract.
 # summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
 
+# Research areas: drive the filter buttons on the Research page (a project can have several)
+research_areas:
+  - Speech motor control
+
 tags:
+  - Articulatory phonetics
   - Tones
   - Ultrasound imaging
   

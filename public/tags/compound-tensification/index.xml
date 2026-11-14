@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Compound Tensification | Fengyue Lisa Zhao</title>
+    <link>http://localhost:1313/tags/compound-tensification/</link>
+      <atom:link href="http://localhost:1313/tags/compound-tensification/index.xml" rel="self" type="application/rss+xml" />
+    <description>Compound Tensification</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 11 May 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu_88080d99dd003e3b.png</url>
+      <title>Compound Tensification</title>
+      <link>http://localhost:1313/tags/compound-tensification/</link>
+    </image>
+    
+    <item>
+      <title>When Do Korean Stop Contrasts Emerge? A Neural Network Approach</title>
+      <link>http://localhost:1313/project/koreanstops/</link>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/koreanstops/</guid>
+      <description>&lt;p&gt;&lt;sup&gt; - &lt;a href=&#34;https://chloedkkwon.github.io/&#34;&gt;Chloe Kwon&lt;/a&gt; &amp;amp; &lt;strong&gt;Fengyue Lisa Zhao&lt;/strong&gt;. Temporal localization of morphologically-conditioned stop categories in Korean: A computational approach. Talk, Computational Acoustics session, 190th Meeting of the Acoustical Society of America. May 11 – 15, 2026. Philadelphia, PA, USA. &lt;/sup&gt;&lt;/p&gt;
+&lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
+&lt;p&gt;The distinction between Korean plain and tense consonants in the word-medial position is subtle because compound tensification allows underlyingly plain stops to surface as tense at compound boundaries. To determine when and where category-related information is present in the acoustic signal, we used a deep neural network-based classification.&lt;/p&gt;
+&lt;h2 id=&#34;method&#34;&gt;Method&lt;/h2&gt;
+&lt;p&gt;We trained bidirectional LSTM classifiers on MFCCs from sentences containing words across morphological and phonological contexts, using two types of input manipulations relative to stop onset: (1) varying temporal window size extending leftward or rightward, and (2) shifting the center of the fixed-size temporal window to different positions. Models classified stops as plain or tense. We evaluated performance using classification accuracy as well as confusion rates, calculated as the proportion of plain stops misclassified as tense and vice versa.&lt;/p&gt;
+&lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
+&lt;p&gt;Results show that category-related information emerges both earlier and later than predicted by standard theoretical assumptions, with stronger effects later in time, indicating carryover from stop closure into the following vowel. Importantly, confusion rates are higher in compounds than in simplex nouns, suggesting reduced acoustic distinctiveness under compound tensification. These findings demonstrate that this method can localize category-related information in time and capture the effects of phonological processes on morphologically conditioned category realization.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/koreanStops/accuracy_by_window_center.png&#34;/&gt;
+  &lt;figcaption&gt;Figure 1. Classification accuracy as a function of window center relative to closure onset (ms) for plain (P) and tense (P*) stops in simplex nouns and compounds, in (a) V_V and (b) S_V contexts. Shaded bands show variability; the dashed horizontal line marks chance. Bars below each panel show the average timing of segmental intervals (before, pre, closure, release, vowel, after) for each condition.&lt;/figcaption&gt;
+&lt;/figure&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

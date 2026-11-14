@@ -37,12 +37,19 @@ a[href^="mailto:"] > div {
   margin-top: 1rem !important; /* smaller margin */
 }
 
+/* Link hover in page text (Teaching, project pages, posts):
+   maroon in light mode, light pink in dark mode */
 .prose a:hover,
 .prose a:focus {
-  color: #F2C4C7 !important;  /* your desired hover color */
-  text-decoration-color: rgb(137, 63, 69) !important;
+  color: #893F45 !important;
+  text-decoration-color: #893F45 !important;
   outline: none; /* optional: remove focus outline if undesired */
   cursor: pointer;
+}
+.dark .prose a:hover,
+.dark .prose a:focus {
+  color: #F2C4C7 !important;
+  text-decoration-color: #F2C4C7 !important;
 }
 
 
@@ -56,15 +63,33 @@ a[href^="mailto:"] > div {
   --color-primary-900: 137 63 69;
 }
 
-.no-underline.bg-primary-100.hover\:bg-primary-300.text-primary-800.text-xs.font-medium.mr-2.px-2\.5.py-0\.5.lg\:px-5.lg\:py-2.rounded.dark\:bg-primary-900.dark\:hover\:bg-primary-700.dark\:text-primary-300 {
-  color: rgb(255, 255, 240) !important;
-  background-color: rgb(137, 63, 69) !important; /* lighter red */
+/* Tag chips on project/post pages: same pill style as the Research-page filter buttons */
+a.no-underline.bg-primary-100[href*="/tags/"] {
+  display: inline-block;
+  margin-bottom: 0.4rem;
+  border: 1.5px solid #893F45;
+  border-radius: 9999px !important;
+  background: transparent !important;
+  color: #893F45 !important;
+  font-weight: 600;
+  transition: background-color 0.2s, color 0.2s;
+}
+a.no-underline.bg-primary-100[href*="/tags/"]:hover {
+  background: #893F45 !important;
+  color: #fff !important;
+}
+.dark a.no-underline.bg-primary-100[href*="/tags/"] {
+  border-color: #D7A1A3;
+  color: #D7A1A3 !important;
+}
+.dark a.no-underline.bg-primary-100[href*="/tags/"]:hover {
+  background: #D7A1A3 !important;
+  color: #1f1416 !important;
 }
 
-.no-underline.bg-primary-100.hover\:bg-primary-300.text-primary-800.text-xs.font-medium.mr-2.px-2\.5.py-0\.5.lg\:px-5.lg\:py-2.rounded.dark\:bg-primary-900.dark\:hover\:bg-primary-700.dark\:text-primary-300:hover {
-  color: rgb(255, 255, 240) !important;
-  background-color: rgb(137, 63, 69) !important; /* lighter red */
-}
+/* Tag label above each project card title: maroon in light mode, rose in dark mode */
+.group span.uppercase.text-primary-700 { color: #893F45; }
+.dark .group span.uppercase.text-primary-700 { color: #D7A1A3; }
 
 .hb-attachment-link.hb-attachment-large {
   color: rgb(137, 63, 69);
@@ -122,3 +147,95 @@ p.line-clamp-3 {
 
 
 
+
+/* Project card title highlight (article-grid view): thin blush underline */
+.bg-gradient-to-r.from-primary-200 {
+  background-image: linear-gradient(to right, #F3E1E2, #F3E1E2) !important;
+}
+.dark .bg-gradient-to-r.from-primary-200 {
+  background-image: linear-gradient(to right, #D7A1A3, #D7A1A3) !important;
+}
+.group:hover .bg-gradient-to-r.from-primary-200 {
+  background-size: 100% 4px !important;
+}
+
+/* Research page: research-area filter buttons (layouts/partials/blox/project-filter.html) */
+.pf-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+.pf-btn {
+  padding: 0.35rem 1rem;
+  border: 1.5px solid #893F45;
+  border-radius: 9999px;
+  background: transparent;
+  color: #893F45;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.pf-btn:hover { background: #F3E1E2; }
+.pf-btn.is-active,
+.pf-btn.is-active:hover { background: #893F45; color: #fff; }
+.pf-btn:focus-visible { outline: 2px solid #893F45; outline-offset: 2px; }
+.dark .pf-btn { border-color: #D7A1A3; color: #D7A1A3; }
+.dark .pf-btn:hover { background: rgba(215, 161, 163, 0.15); }
+.dark .pf-btn.is-active,
+.dark .pf-btn.is-active:hover { background: #D7A1A3; color: #1f1416; }
+.dark .pf-btn:focus-visible { outline-color: #D7A1A3; }
+.pf-item[hidden] { display: none !important; }
+.pf-empty { color: #6b7280; font-size: 0.95rem; }
+
+/* Publications page (layouts/shortcodes/publications.html, data/publications.yaml) */
+.pubs-section + .pubs-section { margin-top: 2.5rem; }
+.pubs-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #893F45;
+  border-bottom: 1.5px solid #F3E1E2;
+  padding-bottom: 0.35rem;
+  margin-bottom: 1rem;
+}
+.pubs-list { list-style: none; padding: 0; margin: 0; }
+.pubs-entry {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+}
+.pubs-year { font-weight: 600; color: #6b7280; padding-top: 0.05rem; }
+.pubs-cite { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+.pubs-title { font-style: normal; }
+.pubs-talk { color: #6b7280; }
+.pubs-links { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+.pubs-btn {
+  display: inline-block;
+  padding: 0.1rem 0.7rem;
+  border: 1.5px solid #893F45;
+  border-radius: 9999px;
+  color: #893F45;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+.pubs-btn:hover { background: #893F45; color: #fff; }
+.dark .pubs-heading { color: #D7A1A3; border-bottom-color: rgba(215, 161, 163, 0.3); }
+.dark .pubs-year, .dark .pubs-talk { color: #9ca3af; }
+.dark .pubs-cite { color: #e5e7eb; }
+.dark .pubs-btn { border-color: #D7A1A3; color: #D7A1A3; }
+.dark .pubs-btn:hover { background: #D7A1A3; color: #1f1416; }
+@media (max-width: 480px) {
+  .pubs-entry { grid-template-columns: 1fr; gap: 0.15rem; }
+}
+
+/* Wider text column on content pages (Teaching, Publications, projects, posts).
+   The theme caps text at 65 characters (~650px); this widens it to ~860px. */
+article main > .prose {
+  max-width: 48rem;
+}

@@ -14,7 +14,7 @@ share: false
 # Display this page in the Featured widget?
 featured: true
 
-# doi: ''
+doi: '10.21437/Interspeech.2025-1876'
 
 # Schedule page publish date (NOT publication's date).
 # publishDate: '2017-01-01T00:00:00Z'
@@ -25,7 +25,7 @@ featured: true
 # publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-# publication: In *LabPhon 19*
+publication: In *Interspeech 2025*
 # publication_short: In *ICW*
 
 # abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
@@ -33,10 +33,16 @@ featured: true
 # Summary. An optional shortened abstract.
 # summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
 
-tags:
-  - Distributional learning
-  - Tones
+# Research areas: drive the filter buttons on the Research page (a project can have several)
+research_areas:
   - Computational modeling
+
+tags:
+  - Computational modeling
+  - Tones
+  - Distributional learning
+  
+  
   
 # Custom links (uncomment lines below)
 # links:
@@ -75,7 +81,7 @@ projects: []
 slides: ""
 ---
 
-<sup> - <strong>Fengyue Lisa Zhao</strong>, Jennifer Kuo. The Role of Contextual Variation in Learning Cantonese Tones from Naturalistic Speech. Proc. Interspeech 2025, 4453-4457, doi:10.21437/Interspeech.2025-1876 </sup>
+<sup> - <strong>Fengyue Lisa Zhao</strong>, Jennifer Kuo. The Role of Contextual Variation in Learning Cantonese Tones from Naturalistic Speech. Proc. Interspeech 2025, 4453-4457, <a href="https://doi.org/10.21437/Interspeech.2025-1876">doi:10.21437/Interspeech.2025-1876</a> </sup>
 
 ## Motivation
 Infants initially discriminate most sound contrasts but quickly attune to those of their native language. This raises the question: how do infants identify the relevant acoustic dimensions for learning phonetic categories? The distributional learning account proposes that infants track the distribution of sounds, and identify acoustic dimensions as contrastive if their distribution has two or more distinct peaks (i.e. multimodal distributions) [1]. However, while multimodality appear in controlled experiments, they are rarely found in naturalistic, highly variable speech, suggesting that multimodality is not a reliable way to identify contrastive dimensions [2]. Recent work comparing languages with/without vowel length contrasts suggests that even without multimodality, contrastive dimensions show more contextual variability: when a dimension is contrastive, the shape of its distribution will vary more across contexts [3]. The distributional learning across contexts hypothesis proposes that infants utilize this contextual variability to distinguish phonetic categories. This study tests this hypothesis by examining Hong Kong Cantonese tones, exploring whether ease of acquiring different tonal contrasts is linked to their contextual variability in distribution shape. Cantonese serves as a valuable test case due to the overlapping acoustic distributions between its six tones: high-level (T1), high-rising (T2), mid-level (T3), low-falling (T4), low-rising (T5), and low-level (T6). 

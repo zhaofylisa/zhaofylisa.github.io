@@ -1,0 +1,27 @@
+{{/* Tag (term) pages, e.g. /tags/speech-timing/: same card grid as the Research page.
+     Overrides the theme's _default/list.html for taxonomy term pages only. */}}
+{{ define "main" }}
+
+<div class="max-w-prose mx-auto flex justify-center">
+  <article class="prose prose-slate lg:prose-xl dark:prose-invert">
+    <h1 class="lg:text-6xl">{{ .Title }}</h1>
+    {{ .Content }}
+  </article>
+</div>
+
+{{ $paginator := .Paginate .Pages.ByDate.Reverse }}
+{{ $config := dict "columns" 3 "len" (len $paginator.Pages) "fill_image" false }}
+
+<div class="flex flex-col items-center px-6">
+
+  {{ partial "functions/render_view" (dict "fragment" "start" "page" . "item" . "view" "article-grid" "config" $config) }}
+  {{ range $index, $item := $paginator.Pages }}
+    {{ partial "functions/render_view" (dict "page" $item "item" $item "view" "article-grid" "index" $index "config" $config) }}
+  {{ end }}
+  {{ partial "functions/render_view" (dict "fragment" "end" "page" . "item" . "view" "article-grid") }}
+
+  {{ partial "components/paginator" . }}
+
+</div>
+
+{{ end }}

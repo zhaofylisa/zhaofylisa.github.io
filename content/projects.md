@@ -9,15 +9,18 @@ design:
 
 # Page sections
 sections:
-  - block: collection
+  # Custom block: layouts/partials/blox/project-filter.html
+  # Each project sets `research_areas:` in its front matter; one button is made per area.
+  - block: project-filter
     content:
-      title: Selected Projects
-      # text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
-      filters:
-        folders:
-          - project
+      title: Projects
+      folder: project
+      # Button order (areas not listed here are added after these automatically)
+      areas:
+        - Speech motor control
+        - Computational modeling
+        - Prosody & meaning
     design:
-      view: article-grid
-      fill_image: false
       columns: 3
+      fill_image: false
 ---

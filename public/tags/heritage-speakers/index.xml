@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Heritage Speakers | Fengyue Lisa Zhao</title>
+    <link>http://localhost:1313/tags/heritage-speakers/</link>
+      <atom:link href="http://localhost:1313/tags/heritage-speakers/index.xml" rel="self" type="application/rss+xml" />
+    <description>Heritage Speakers</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu_88080d99dd003e3b.png</url>
+      <title>Heritage Speakers</title>
+      <link>http://localhost:1313/tags/heritage-speakers/</link>
+    </image>
+    
+    <item>
+      <title>Tone–Segment Timing under Auditory Feedback Masking in L1 and Heritage Mandarin Speakers</title>
+      <link>http://localhost:1313/project/maskingtonetiming/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/maskingtonetiming/</guid>
+      <description>&lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
+&lt;p&gt;Auditory feedback is central to speech motor control, but its role in the temporal coordination of tonal and segmental articulation remains unclear.&lt;/p&gt;
+&lt;h2 id=&#34;method&#34;&gt;Method&lt;/h2&gt;
+&lt;p&gt;This study examines tone–segment timing in 10 L1 and 5 heritage Mandarin speakers under normal and noise-masked auditory feedback.&lt;/p&gt;
+&lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
+&lt;p&gt;Bayesian distributional regression models showed that tone-onset-to-syllable-onset coordination was the most stable temporal relationship. Noise masking reduced temporal variability for L1 speakers, consistent with increased reliance on internal (or predictive) feedback control, but had little effect on heritage speakers. These findings provide evidence that auditory feedback contributes to the stability of tone–segment timing, and that the ability to rely on internal feedback when external feedback is degraded depends on language experience.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

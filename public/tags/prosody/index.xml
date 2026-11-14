@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Prosody | Fengyue Lisa Zhao</title>
+    <link>http://localhost:1313/tags/prosody/</link>
+      <atom:link href="http://localhost:1313/tags/prosody/index.xml" rel="self" type="application/rss+xml" />
+    <description>Prosody</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 26 May 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu_88080d99dd003e3b.png</url>
+      <title>Prosody</title>
+      <link>http://localhost:1313/tags/prosody/</link>
+    </image>
+    
+    <item>
+      <title>The Prosody of English Since-When Questions</title>
+      <link>http://localhost:1313/project/sincewhen/</link>
+      <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/sincewhen/</guid>
+      <description>&lt;p&gt;&lt;sup&gt; - &lt;a href=&#34;https://youngdongcho-ling.github.io/&#34;&gt;Youngdong Cho&lt;/a&gt;, &lt;strong&gt;Fengyue Lisa Zhao&lt;/strong&gt;, &amp;amp; &lt;a href=&#34;https://chloedkkwon.github.io/&#34;&gt;Chloe Dokyung Kwon&lt;/a&gt;. The prosodic realization of English since-when questions. Proc. Speech Prosody 2026, 564–568. May 26 – 29, 2026. Philadelphia, PA, USA. &lt;a href=&#34;https://doi.org/10.21437/SpeechProsody.2026-114&#34;&gt;doi:10.21437/SpeechProsody.2026-114&lt;/a&gt; &lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;&lt;sup&gt; - &lt;a href=&#34;https://youngdongcho-ling.github.io/&#34;&gt;Youngdong Cho&lt;/a&gt;, &lt;strong&gt;Fengyue Lisa Zhao&lt;/strong&gt;, &amp;amp; &lt;a href=&#34;https://chloedkkwon.github.io/&#34;&gt;Chloe Dokyung Kwon&lt;/a&gt;. The role of prosody in distinguishing meaning in English since-when questions. LabPhon 20. June 26 – 28, 2026. Montréal, Québec, Canada. &lt;/sup&gt;&lt;/p&gt;
+&lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
+&lt;p&gt;Prosody signals context-dependent interpretations of string-identical sentences, but only a few acoustic studies tested for a systematic association between interpretation and prosodic realization. This study examines English since-when questions, which can be used to ask for the time reference of an event (information-seeking) or express speaker’s incredulity toward the preceding utterance. These interpretations have been suggested to exhibit distinct prosodic patterns: incredulous since-when questions carry emphatic stress on when and a low utterance-final boundary tone. However, no experimental work has examined their acoustic realization yet. The present study addresses this gap by testing whether speakers reliably produce distinct prosodic patterns for these interpretations.&lt;/p&gt;
+&lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
+&lt;p&gt;Regression results showed that in incredulous since-when questions, prominence falls on when, realized with significantly lower F0 mean, wider F0 range, and longer duration compared to information-seeking since-when questions. In addition, we fitted generalized additive mixed models (GAMMs) to capture the dynamic realization of F0 over time, further revealing distinct F0 contour shapes for the two interpretations: Incredulous since-when questions showed steeper F0 valley on when and the strong syllable of the final noun, and lower overall F0 levels, especially on the utterance-final word. Our findings thus suggest that speakers clearly distinguish two interpretations of English since-when questions prosodically.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/sinceWhen/gamm_f0_contours_2syll_noun.png&#34;/&gt;
+  &lt;figcaption&gt;Figure 1. Top: GAMM-fitted recentered F0 contours of female speakers with 95% CIs, aligned at the offset of when, for utterances ending in a 2-syllable noun. Bottom: predicted context differences (Incredulous – Information-seeking) with 95% CIs, with significant regions highlighted in red.&lt;/figcaption&gt;
+&lt;/figure&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

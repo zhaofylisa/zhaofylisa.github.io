@@ -1,9 +1,9 @@
 <!doctype html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: August 25, 2026 --><html lang="en-us" dir="ltr"
+<!-- Last Published: November 14, 2026 --><html lang="en-us" dir="ltr"
       data-wc-theme-default="system">
   
-<head>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -44,7 +44,7 @@
   <meta name="description" content="" />
 
   
-  <link rel="alternate" hreflang="en-us" href="https://example.com/projects/" />
+  <link rel="alternate" hreflang="en-us" href="http://localhost:1313/projects/" />
 
   
   
@@ -66,7 +66,7 @@
 
   
     
-    <link href="/css/custom.min.e97b5e78319128ef80b23624d2b69d0d220f1c76f3dabb5f0569361fb423e26c.css" rel="stylesheet" />
+    <link href="/css/custom.min.3a601198a2f71795becb2018091560f4708281d7183b0e234cb7c960cc306e68.css" rel="stylesheet" />
   
 
   <script>
@@ -164,7 +164,7 @@
   <link rel="icon" type="image/png" href="/media/icon_hu_36d38cc90d602a4.png" />
   <link rel="apple-touch-icon" type="image/png" href="/media/icon_hu_a7bdbb7aac91ba59.png" />
 
-  <link rel="canonical" href="https://example.com/projects/" />
+  <link rel="canonical" href="http://localhost:1313/projects/" />
 
   
   
@@ -187,10 +187,10 @@
   <meta property="twitter:card" content="summary" />
   
   <meta property="og:site_name" content="Fengyue Lisa Zhao" />
-  <meta property="og:url" content="https://example.com/projects/" />
+  <meta property="og:url" content="http://localhost:1313/projects/" />
   <meta property="og:title" content="Projects | Fengyue Lisa Zhao" />
-  <meta property="og:description" content="" /><meta property="og:image" content="https://example.com/media/icon_hu_88080d99dd003e3b.png" />
-    <meta property="twitter:image" content="https://example.com/media/icon_hu_88080d99dd003e3b.png" /><meta property="og:locale" content="en-us" />
+  <meta property="og:description" content="" /><meta property="og:image" content="http://localhost:1313/media/icon_hu_88080d99dd003e3b.png" />
+    <meta property="twitter:image" content="http://localhost:1313/media/icon_hu_88080d99dd003e3b.png" /><meta property="og:locale" content="en-us" />
   
     
       <meta
@@ -260,26 +260,37 @@
   
   
   
-    
-      
-      
-        
-        
-          
-        
-          
-        
-          
-        
-          
-        
-          
-        
-        
-        
-      
-    
   
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+    
+      
+      
+        
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+        
+        
+      
+    
   
   
   
@@ -429,8 +440,8 @@
   
   <script
     defer
-    src="/js/hugo-blox-en.min.8c8ea06bd0420f5067e52fa727b9f92303757322ba4431774153d59a9735eadb.js"
-    integrity="sha256-jI6ga9BCD1Bn5S&#43;nJ7n5IwN1cyK6RDF3QVPVmpc16ts="
+    src="/js/hugo-blox-en.min.js"
+    integrity=""
   ></script>
 
   
@@ -524,6 +535,20 @@
           
           href="/projects"
         >Research</a
+        >
+      </li>
+      
+      
+      
+      
+      
+      
+      <li class="nav-item">
+        <a
+          class="nav-link "
+          
+          href="/publications"
+        >Publications</a
         >
       </li>
       
@@ -678,7 +703,7 @@
 
 
 
-<section id="section-collection" class="relative hbb-section blox-collection  " style="padding: 5rem 0 5rem 0;" >
+<section id="section-project-filter" class="relative hbb-section blox-project-filter  " style="padding: 5rem 0 5rem 0;" >
  <div class="home-section-bg " >
    
  </div>
@@ -698,43 +723,41 @@
 
 
 
-  
-
-
-
-
-
-
-
-
 
   
-  
-  
-  
+    
   
 
+  
+    
+  
 
+  
+    
+  
 
+  
+    
+  
 
+  
+    
+  
 
+  
+    
+  
 
+  
+    
+  
 
+  
+    
+  
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  
+    
   
 
 
@@ -742,16 +765,25 @@
 
 
 <div class="flex flex-col items-center max-w-prose mx-auto gap-3 justify-center px-6 md:px-0">
-
-  <div class="mb-6 text-3xl font-bold text-gray-900 dark:text-white">
-    Selected Projects
-  </div>
-
+  <div class="mb-6 text-3xl font-bold text-gray-900 dark:text-white">Projects</div>
   
 </div>
 
 
-<div class="flex flex-col items-center px-6">
+<div class="project-filter flex flex-col items-center px-6" id="project-filter-main">
+
+  
+  <div class="pf-buttons" role="group" aria-label="Filter projects by research area">
+    <button type="button" class="pf-btn is-active" data-filter="all" aria-pressed="true">All</button>
+    
+    <button type="button" class="pf-btn" data-filter="speech-motor-control" aria-pressed="false">Speech motor control</button>
+    
+    <button type="button" class="pf-btn" data-filter="computational-modeling" aria-pressed="false">Computational modeling</button>
+    
+    <button type="button" class="pf-btn" data-filter="prosody-meaning" aria-pressed="false">Prosody &amp; meaning</button>
+    
+  </div>
+  
 
   
   
@@ -760,9 +792,11 @@
 <div class="container px-8 mx-auto xl:px-5 py-5 lg:py-8 max-w-screen-lg ">
   <div class="grid gap-10 md:grid-cols-3 lg:gap-10">
 
-
   
     
+    
+    <div class="pf-item" data-areas="speech-motor-control">
+      
 
 
 
@@ -784,41 +818,42 @@
 
     <a
       class="relative block aspect-video"
-      href="/project/ultrasoundtones/" >
+      href="/project/maskingarticulation/" >
 
-      <img alt="Laryngeal Elevation in Native and Non-native Lexical Tone Production"
+      <img alt="Temporal and Articulatory Adjustments under Degraded Auditory Feedback in Mandarin Tone Production"
            class="object-contain transition-all"
            data-nimg="fill"
            decoding="async"
-           fetchpriority="high" height="540" loading="lazy" src="/project/ultrasoundtones/featured_hu_344d32a826f31c41.webp"
+           fetchpriority="high" height="476" loading="lazy" src="/project/maskingarticulation/featured_hu_51af2a27d943f5d9.webp"
            style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
-           width="920"></a>
+           width="960"></a>
   </div>
   
   <div class="">
     <div class="">
       <div class="flex gap-3">
         
-        <a href="/tags/tones/"><span
-          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Tones</span></a>
+        <a href="/tags/auditory-feedback/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Auditory Feedback</span></a>
         
       </div>
       
       <h2 class="text-lg font-semibold leading-snug tracking-tight mt-2 dark:text-white"><a
-        href="/project/ultrasoundtones/" ><span
-        class="bg-gradient-to-r from-primary-200 to-primary-100 bg-[length:0px_10px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 hover:bg-[length:100%_3px] group-hover:bg-[length:100%_10px] dark:from-primary-800 dark:to-primary-900">Laryngeal Elevation in Native and Non-native Lexical Tone Production
+        href="/project/maskingarticulation/" ><span
+        class="bg-gradient-to-r from-primary-200 to-primary-100 bg-[length:0px_10px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 hover:bg-[length:100%_3px] group-hover:bg-[length:100%_10px] dark:from-primary-800 dark:to-primary-900">Temporal and Articulatory Adjustments under Degraded Auditory Feedback in Mandarin Tone Production
           </span></a>
       </h2>
       
       <div class="grow"><p class="mt-2 line-clamp-3 text-sm text-gray-500 dark:text-gray-400"><a
-        href="/project/ultrasoundtones/" >
-         - Fengyue Lisa Zhao, Sam Tilsen, &amp; Mark Tiede. Laryngeal elevation in native and non-native lexical tone production. 190th Meeting of the Acoustical Society of America. May 11 – 15, 2026. Philadelphia, PA, USA. </a></p>
+        href="/project/maskingarticulation/" >
+        Motivation This study investigated whether degraded auditory feedback results in temporal and articulatory adjustments in Mandarin tone production.
+Method Facial video and ultrasound tongue imaging were used to track articulatory movements. Five native Mandarin speakers produced syllables with different tones under normal and noise-masked feedback.</a></p>
       </div>
       <div class="flex-none">
         <div class="mt-3 flex items-center space-x-3 text-gray-500 dark:text-gray-400 cursor-default">
           
           
-          <time class="truncate text-sm" datetime="2026-05-04">May 4, 2026</time>
+          <time class="truncate text-sm" datetime="2026-09-01">Sep 1, 2026</time>
         </div>
       </div>
 
@@ -826,8 +861,82 @@
   </div>
 </div>
 
+    </div>
   
     
+    
+    <div class="pf-item" data-areas="speech-motor-control">
+      
+
+
+
+
+
+
+
+
+
+<div class="group cursor-pointer">
+
+  
+  
+  
+    
+  
+  
+  <div class="overflow-hidden rounded-md bg-gray-100 transition-all hover:scale-105 dark:bg-gray-800">
+
+    <a
+      class="relative block aspect-video"
+      href="/project/maskingtonetiming/" >
+
+      <img alt="Tone–Segment Timing under Auditory Feedback Masking in L1 and Heritage Mandarin Speakers"
+           class="object-contain transition-all"
+           data-nimg="fill"
+           decoding="async"
+           fetchpriority="high" height="480" loading="lazy" src="/project/maskingtonetiming/featured_hu_a5aff366b45d3232.webp"
+           style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+           width="960"></a>
+  </div>
+  
+  <div class="">
+    <div class="">
+      <div class="flex gap-3">
+        
+        <a href="/tags/auditory-feedback/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Auditory Feedback</span></a>
+        
+      </div>
+      
+      <h2 class="text-lg font-semibold leading-snug tracking-tight mt-2 dark:text-white"><a
+        href="/project/maskingtonetiming/" ><span
+        class="bg-gradient-to-r from-primary-200 to-primary-100 bg-[length:0px_10px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 hover:bg-[length:100%_3px] group-hover:bg-[length:100%_10px] dark:from-primary-800 dark:to-primary-900">Tone–Segment Timing under Auditory Feedback Masking in L1 and Heritage Mandarin Speakers
+          </span></a>
+      </h2>
+      
+      <div class="grow"><p class="mt-2 line-clamp-3 text-sm text-gray-500 dark:text-gray-400"><a
+        href="/project/maskingtonetiming/" >
+        Motivation Auditory feedback is central to speech motor control, but its role in the temporal coordination of tonal and segmental articulation remains unclear.
+Method This study examines tone–segment timing in 10 L1 and 5 heritage Mandarin speakers under normal and noise-masked auditory feedback.</a></p>
+      </div>
+      <div class="flex-none">
+        <div class="mt-3 flex items-center space-x-3 text-gray-500 dark:text-gray-400 cursor-default">
+          
+          
+          <time class="truncate text-sm" datetime="2026-09-01">Sep 1, 2026</time>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+    </div>
+  
+    
+    
+    <div class="pf-item" data-areas="speech-motor-control">
+      
 
 
 
@@ -864,8 +973,8 @@
     <div class="">
       <div class="flex gap-3">
         
-        <a href="/tags/temporal-auditory-feedback-perturbation/"><span
-          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Temporal Auditory Feedback Perturbation</span></a>
+        <a href="/tags/auditory-feedback/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Auditory Feedback</span></a>
         
       </div>
       
@@ -877,13 +986,13 @@
       
       <div class="grow"><p class="mt-2 line-clamp-3 text-sm text-gray-500 dark:text-gray-400"><a
         href="/project/tfp/" >
-        This study investigates the online response of the speech motor control system to temporally perturbed auditory feedback using a novel Unpredictable Temporal Feedback Perturbation (UTFP) paradigm. Unlike Adaptive Temporal Feedback Perturbation (ATFP), in which predictable perturbations induce adaptation over repeated trials, UTFP applies brief temporal perturbations at random times on random trials to isolate the immediate, online response of the system.</a></p>
+         - Fengyue Lisa Zhao &amp; Sam Tilsen (2026). Unpredictable temporal feedback perturbation dissociates mismatch detection from correction. Journal of Phonetics, 118, 101519. doi:10.1016/j.wocn.2026.101519 This study investigates the online response of the speech motor control system to temporally perturbed auditory feedback using a novel Unpredictable Temporal Feedback Perturbation (UTFP) paradigm. Unlike Adaptive Temporal Feedback Perturbation (ATFP), in which predictable perturbations induce adaptation over repeated trials, UTFP applies brief temporal perturbations at random times on random trials to isolate the immediate, online response of the system.</a></p>
       </div>
       <div class="flex-none">
         <div class="mt-3 flex items-center space-x-3 text-gray-500 dark:text-gray-400 cursor-default">
           
           
-          <time class="truncate text-sm" datetime="2025-03-29">Mar 29, 2025</time>
+          <time class="truncate text-sm" datetime="2026-07-17">Jul 17, 2026</time>
         </div>
       </div>
 
@@ -891,8 +1000,219 @@
   </div>
 </div>
 
+    </div>
   
     
+    
+    <div class="pf-item" data-areas="prosody-meaning">
+      
+
+
+
+
+
+
+
+
+
+<div class="group cursor-pointer">
+
+  
+  
+  
+    
+  
+  
+  <div class="overflow-hidden rounded-md bg-gray-100 transition-all hover:scale-105 dark:bg-gray-800">
+
+    <a
+      class="relative block aspect-video"
+      href="/project/sincewhen/" >
+
+      <img alt="The Prosody of English Since-When Questions"
+           class="object-contain transition-all"
+           data-nimg="fill"
+           decoding="async"
+           fetchpriority="high" height="540" loading="lazy" src="/project/sincewhen/featured_hu_3ef3b8e9827fc8a2.webp"
+           style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+           width="891"></a>
+  </div>
+  
+  <div class="">
+    <div class="">
+      <div class="flex gap-3">
+        
+        <a href="/tags/prosody/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Prosody</span></a>
+        
+      </div>
+      
+      <h2 class="text-lg font-semibold leading-snug tracking-tight mt-2 dark:text-white"><a
+        href="/project/sincewhen/" ><span
+        class="bg-gradient-to-r from-primary-200 to-primary-100 bg-[length:0px_10px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 hover:bg-[length:100%_3px] group-hover:bg-[length:100%_10px] dark:from-primary-800 dark:to-primary-900">The Prosody of English Since-When Questions
+          </span></a>
+      </h2>
+      
+      <div class="grow"><p class="mt-2 line-clamp-3 text-sm text-gray-500 dark:text-gray-400"><a
+        href="/project/sincewhen/" >
+         - Youngdong Cho, Fengyue Lisa Zhao, &amp; Chloe Dokyung Kwon. The prosodic realization of English since-when questions. Proc. Speech Prosody 2026, 564–568. May 26 – 29, 2026. Philadelphia, PA, USA. doi:10.21437/SpeechProsody.2026-114 - Youngdong Cho, Fengyue Lisa Zhao, &amp; Chloe Dokyung Kwon. The role of prosody in distinguishing meaning in English since-when questions. LabPhon 20. June 26 – 28, 2026. Montréal, Québec, Canada. </a></p>
+      </div>
+      <div class="flex-none">
+        <div class="mt-3 flex items-center space-x-3 text-gray-500 dark:text-gray-400 cursor-default">
+          
+          
+          <time class="truncate text-sm" datetime="2026-05-26">May 26, 2026</time>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+    </div>
+  
+    
+    
+    <div class="pf-item" data-areas="computational-modeling">
+      
+
+
+
+
+
+
+
+
+
+<div class="group cursor-pointer">
+
+  
+  
+  
+    
+  
+  
+  <div class="overflow-hidden rounded-md bg-gray-100 transition-all hover:scale-105 dark:bg-gray-800">
+
+    <a
+      class="relative block aspect-video"
+      href="/project/koreanstops/" >
+
+      <img alt="Temporal Localization of Morphologically-Conditioned Stop Categories in Korean: A Computational Approach"
+           class="object-contain transition-all"
+           data-nimg="fill"
+           decoding="async"
+           fetchpriority="high" height="293" loading="lazy" src="/project/koreanstops/featured_hu_e3ca799f9accb93e.webp"
+           style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+           width="554"></a>
+  </div>
+  
+  <div class="">
+    <div class="">
+      <div class="flex gap-3">
+        
+        <a href="/tags/computational-modeling/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Computational Modeling</span></a>
+        
+      </div>
+      
+      <h2 class="text-lg font-semibold leading-snug tracking-tight mt-2 dark:text-white"><a
+        href="/project/koreanstops/" ><span
+        class="bg-gradient-to-r from-primary-200 to-primary-100 bg-[length:0px_10px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 hover:bg-[length:100%_3px] group-hover:bg-[length:100%_10px] dark:from-primary-800 dark:to-primary-900">Temporal Localization of Morphologically-Conditioned Stop Categories in Korean: A Computational Approach
+          </span></a>
+      </h2>
+      
+      <div class="grow"><p class="mt-2 line-clamp-3 text-sm text-gray-500 dark:text-gray-400"><a
+        href="/project/koreanstops/" >
+        Using bidirectional LSTM classifiers to locate when and where Korean plain vs. tense stop information appears in the acoustic signal, and how compound tensification blurs the contrast.</a></p>
+      </div>
+      <div class="flex-none">
+        <div class="mt-3 flex items-center space-x-3 text-gray-500 dark:text-gray-400 cursor-default">
+          
+          
+          <time class="truncate text-sm" datetime="2026-05-11">May 11, 2026</time>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+    </div>
+  
+    
+    
+    <div class="pf-item" data-areas="speech-motor-control">
+      
+
+
+
+
+
+
+
+
+
+<div class="group cursor-pointer">
+
+  
+  
+  
+    
+  
+  
+  <div class="overflow-hidden rounded-md bg-gray-100 transition-all hover:scale-105 dark:bg-gray-800">
+
+    <a
+      class="relative block aspect-video"
+      href="/project/ultrasoundtones/" >
+
+      <img alt="Laryngeal Elevation in Native and Non-native Lexical Tone Production"
+           class="object-contain transition-all"
+           data-nimg="fill"
+           decoding="async"
+           fetchpriority="high" height="540" loading="lazy" src="/project/ultrasoundtones/featured_hu_344d32a826f31c41.webp"
+           style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+           width="920"></a>
+  </div>
+  
+  <div class="">
+    <div class="">
+      <div class="flex gap-3">
+        
+        <a href="/tags/articulatory-phonetics/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Articulatory Phonetics</span></a>
+        
+      </div>
+      
+      <h2 class="text-lg font-semibold leading-snug tracking-tight mt-2 dark:text-white"><a
+        href="/project/ultrasoundtones/" ><span
+        class="bg-gradient-to-r from-primary-200 to-primary-100 bg-[length:0px_10px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 hover:bg-[length:100%_3px] group-hover:bg-[length:100%_10px] dark:from-primary-800 dark:to-primary-900">Laryngeal Elevation in Native and Non-native Lexical Tone Production
+          </span></a>
+      </h2>
+      
+      <div class="grow"><p class="mt-2 line-clamp-3 text-sm text-gray-500 dark:text-gray-400"><a
+        href="/project/ultrasoundtones/" >
+         - Fengyue Lisa Zhao, Sam Tilsen, &amp; Mark Tiede. Laryngeal elevation in native and non-native lexical tone production. 190th Meeting of the Acoustical Society of America. May 11 – 15, 2026. Philadelphia, PA, USA. </a></p>
+      </div>
+      <div class="flex-none">
+        <div class="mt-3 flex items-center space-x-3 text-gray-500 dark:text-gray-400 cursor-default">
+          
+          
+          <time class="truncate text-sm" datetime="2026-05-04">May 4, 2026</time>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+    </div>
+  
+    
+    
+    <div class="pf-item" data-areas="computational-modeling">
+      
 
 
 
@@ -929,8 +1249,8 @@
     <div class="">
       <div class="flex gap-3">
         
-        <a href="/tags/distributional-learning/"><span
-          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Distributional Learning</span></a>
+        <a href="/tags/computational-modeling/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Computational Modeling</span></a>
         
       </div>
       
@@ -956,8 +1276,12 @@
   </div>
 </div>
 
+    </div>
   
     
+    
+    <div class="pf-item" data-areas="computational-modeling">
+      
 
 
 
@@ -994,8 +1318,8 @@
     <div class="">
       <div class="flex gap-3">
         
-        <a href="/tags/unsupervised-learning/"><span
-          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Unsupervised Learning</span></a>
+        <a href="/tags/computational-modeling/"><span
+          class="inline-block text-xs font-medium tracking-wider uppercase mt-5 text-primary-700 dark:text-primary-300">Computational Modeling</span></a>
         
       </div>
       
@@ -1021,8 +1345,12 @@
   </div>
 </div>
 
+    </div>
   
     
+    
+    <div class="pf-item" data-areas="prosody-meaning">
+      
 
 
 
@@ -1086,17 +1414,53 @@
   </div>
 </div>
 
+    </div>
   
-
     </div>
 </div>
 
 
+  <p class="pf-empty" hidden>No projects in this area yet.</p>
 </div>
 
+<script>
+(function () {
+  var root = document.getElementById("project-filter-main");
+  if (!root) return;
+  var buttons = root.querySelectorAll('.pf-btn');
+  var items = root.querySelectorAll('.pf-item');
+  var empty = root.querySelector('.pf-empty');
 
+  function apply(filter) {
+    var shown = 0;
+    items.forEach(function (el) {
+      var areas = (el.getAttribute('data-areas') || '').split(' ');
+      var show = filter === 'all' || areas.indexOf(filter) !== -1;
+      el.hidden = !show;
+      if (show) shown++;
+    });
+    buttons.forEach(function (b) {
+      var active = b.getAttribute('data-filter') === filter;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    if (empty) empty.hidden = shown > 0;
+  }
 
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      apply(f);
+      
+      history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f);
+    });
+  });
 
+  
+  var initial = decodeURIComponent(location.hash.replace('#', ''));
+  if (initial && root.querySelector('.pf-btn[data-filter="' + initial + '"]')) apply(initial);
+})();
+</script>
 
 
   

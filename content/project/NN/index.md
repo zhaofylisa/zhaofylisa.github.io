@@ -29,10 +29,15 @@ publication: In *LabPhon 19*
 # Summary. An optional shortened abstract.
 # summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
 
+# Research areas: drive the filter buttons on the Research page (a project can have several)
+research_areas:
+  - Computational modeling
+
 tags:
+  - Computational modeling
   - Unsupervised learning
   - Phonological categories
-  - Computational modeling
+  
   
 
 # Display this page in the Featured widget?

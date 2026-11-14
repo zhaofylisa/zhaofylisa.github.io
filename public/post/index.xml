@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News | Fengyue Lisa Zhao</title>
-    <link>https://example.com/post/</link>
-      <atom:link href="https://example.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <link>http://localhost:1313/post/</link>
+      <atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
     <description>News</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 17 Jul 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://example.com/media/icon_hu_88080d99dd003e3b.png</url>
+      <url>http://localhost:1313/media/icon_hu_88080d99dd003e3b.png</url>
       <title>News</title>
-      <link>https://example.com/post/</link>
+      <link>http://localhost:1313/post/</link>
     </image>
     
     <item>
       <title>🎉 I’m very excited to share my first peer-reviewed journal publication in Journal of Phonetics!</title>
-      <link>https://example.com/post/2026paper/</link>
+      <link>http://localhost:1313/post/2026paper/</link>
       <pubDate>Fri, 17 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://example.com/post/2026paper/</guid>
+      <guid>http://localhost:1313/post/2026paper/</guid>
       <description>&lt;p&gt;I’m very excited to share my first peer-reviewed journal publication! 🎉&lt;/p&gt;
 &lt;p&gt;“Unpredictable temporal feedback perturbation dissociates mismatch detection from correction,” co-authored with Dr. Sam Tilsen, is now published in Journal of Phonetics 📖&lt;/p&gt;
 &lt;p&gt;Access the paper &lt;a href=&#34;https://authors.elsevier.com/a/1nSRpLix%7E569N&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;&lt;/p&gt;
@@ -29,18 +29,18 @@
 &lt;p&gt;More broadly, this work helps us understand how we monitor and control our own speech in real time, contributing to research on speech production, communication, and speech disorders. This project has been a huge part of my PhD journey since I started it in 2023, and seeing it become my first publication is a particularly meaningful milestone.&lt;/p&gt;
 &lt;p&gt;I’m grateful to Sam for his mentorship and collaboration, to all the participants who endured saying “I saw papa yesterday” 280 times for science, to the Cornell Phonetics Lab, to everyone who engaged with this work at conferences, and to the editor and three anonymous reviewers for their insightful feedback. 🧡&lt;/p&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/jphon/screenshot.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/jphon/screenshot.png&#34;/&gt;
 &lt;/figure&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/jphon/demo.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/jphon/demo.png&#34;/&gt;
 &lt;/figure&gt;</description>
     </item>
     
     <item>
       <title>🗣️ I’m presenting at ASA and LabPhon 20 this summer!</title>
-      <link>https://example.com/post/2026summer/</link>
+      <link>http://localhost:1313/post/2026summer/</link>
       <pubDate>Mon, 04 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://example.com/post/2026summer/</guid>
+      <guid>http://localhost:1313/post/2026summer/</guid>
       <description>&lt;p&gt;Excited to share that our poster, &lt;strong&gt;“Laryngeal elevation in native and non-native lexical tone production,”&lt;/strong&gt; will be presented at two upcoming conferences this summer:&lt;/p&gt;
 &lt;p&gt;📍 &lt;strong&gt;190th Meeting of the Acoustical Society of America (ASA)&lt;/strong&gt; |
 May 11–15, 2026 | Philadelphia, PA, USA&lt;/p&gt;
@@ -52,9 +52,9 @@ June 26–28, 2026 | Montréal, Québec, Canada&lt;/p&gt;
     
     <item>
       <title>🗣️ I’m presenting at Interspeech 2025 in Rotterdam!</title>
-      <link>https://example.com/post/2025interspeech/</link>
+      <link>http://localhost:1313/post/2025interspeech/</link>
       <pubDate>Sun, 13 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>https://example.com/post/2025interspeech/</guid>
+      <guid>http://localhost:1313/post/2025interspeech/</guid>
       <description>&lt;p&gt;I’m excited to present my paper &amp;ldquo;The Role of Contextual Variation in Learning Cantonese Tones from Naturalistic Speech&amp;rdquo;, co-authored with Dr. Jennifer Kuo, at the 26th edition of the Interspeech Conference (Interspeech 2025), held in Rotterdam, The Netherlands from August 17–21.&lt;/p&gt;
 &lt;p&gt;I look forward to sharing our findings and connecting with fellow researchers in speech science!&lt;/p&gt;
 </description>
@@ -62,9 +62,9 @@ June 26–28, 2026 | Montréal, Québec, Canada&lt;/p&gt;
     
     <item>
       <title>🗣️ I gave a podium talk at the Boston Speech Motor Control Symposium!</title>
-      <link>https://example.com/post/2025bsmc/</link>
+      <link>http://localhost:1313/post/2025bsmc/</link>
       <pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>https://example.com/post/2025bsmc/</guid>
+      <guid>http://localhost:1313/post/2025bsmc/</guid>
       <description>&lt;p&gt;In June 2025, I presented my research titled &amp;ldquo;Unpredictable Temporal Auditory Feedback Perturbation Induces Lengthening, Not Compensation&amp;rdquo;, co-authored with Dr. Sam Tilsen, at the 5th Biennial Boston Speech Motor Control Symposium (BSMCS’25), hosted at Boston University.&lt;/p&gt;
 &lt;p&gt;I was grateful to receive a Student Travel Award from the Boston Speech Motor Control Symposium to support my participation in this event.&lt;/p&gt;
 </description>
@@ -72,9 +72,9 @@ June 26–28, 2026 | Montréal, Québec, Canada&lt;/p&gt;
     
     <item>
       <title>🗣️ I gave a talk at TAI 2025!</title>
-      <link>https://example.com/post/2025tai/</link>
+      <link>http://localhost:1313/post/2025tai/</link>
       <pubDate>Fri, 16 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://example.com/post/2025tai/</guid>
+      <guid>http://localhost:1313/post/2025tai/</guid>
       <description>&lt;p&gt;In May 2025, I presented my talk &amp;ldquo;Distributional Learning Across Contexts: Learning Cantonese Tones in Naturalistic Speech&amp;rdquo;, co-authored with Dr. Jennifer Kuo, at the 3rd International Conference on Tone and Intonation (TAI 2025), held at the Institute for Phonetics and Speech Processing, Ludwig-Maximilians-Universität in Munich, Germany.&lt;/p&gt;
 &lt;p&gt;I&amp;rsquo;m thankful to the International Phonetic Association for supporting my participation with an IPA Student Award, which helped make this international travel possible.&lt;/p&gt;
 </description>
@@ -82,9 +82,9 @@ June 26–28, 2026 | Montréal, Québec, Canada&lt;/p&gt;
     
     <item>
       <title>🎉 I passed my second qualifying exam and became a phd candidate!</title>
-      <link>https://example.com/post/2025a-exam/</link>
+      <link>http://localhost:1313/post/2025a-exam/</link>
       <pubDate>Fri, 09 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://example.com/post/2025a-exam/</guid>
+      <guid>http://localhost:1313/post/2025a-exam/</guid>
       <description>&lt;p&gt;In May 2025, I successfully passed my second qualifying exam and officially advanced to PhD candidacy in Linguistics at Cornell University.&lt;/p&gt;
 &lt;p&gt;My dissertation is titled &lt;em&gt;&amp;ldquo;The Role of Contextual Variation in Learning Cantonese Tones from Naturalistic Speech.&amp;rdquo;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;My committee consists of Professor Jennifer Kuo (Co-Chair), Professor Marten van Schijndel (Co-Chair), and Professor Samuel Tilsen.&lt;/p&gt;

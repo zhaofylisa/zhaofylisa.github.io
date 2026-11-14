@@ -101,4 +101,4 @@ I am part of the
 <a href="https://c-psyd.github.io/" style="color: #AEDCF0;"target="_blank" rel="noopener">Computational Psycholinguistics Discussions research group</a>.
 </span>
 
-<p align="right" style="color: #F8F8F2;"><i>Updated Aug 2026</i></p>
+<p align="right" style="color: #F8F8F2;"><i>Updated Nov. 2026</i></p>

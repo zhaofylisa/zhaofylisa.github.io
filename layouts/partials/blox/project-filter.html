@@ -1,0 +1,101 @@
+{{/* Custom block: project grid with research-area filter buttons.
+     Usage in a landing page:
+       - block: project-filter
+         content:
+           title: Research
+           folder: project            # content section to list (default: project)
+           areas: [Area A, Area B]    # optional: button order; other areas used by projects are appended
+         design:
+           columns: 3
+           fill_image: false
+     Each project lists its areas in front matter:  research_areas: [Area A, Area B]
+     Cards reuse the theme's article-grid view. */}}
+
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $folder := $block.content.folder | default "project" }}
+
+{{ $query := where site.RegularPages "Section" $folder }}
+{{ $query = sort $query "Date" "desc" }}
+
+{{/* Button order: configured areas first, then any other area used by a project */}}
+{{ $areas := slice }}
+{{ range $block.content.areas }}{{ $areas = $areas | append . }}{{ end }}
+{{ range $query }}
+  {{ range .Params.research_areas }}
+    {{ if not (in $areas .) }}{{ $areas = $areas | append . }}{{ end }}
+  {{ end }}
+{{ end }}
+
+{{ $uid := printf "project-filter-%s" ($block.id | default "main") }}
+
+{{ with $block.content.title }}
+<div class="flex flex-col items-center max-w-prose mx-auto gap-3 justify-center px-6 md:px-0">
+  <div class="mb-6 text-3xl font-bold text-gray-900 dark:text-white">{{ . | emojify | $page.RenderString }}</div>
+  {{ with $block.content.text }}<p>{{ . | emojify | $page.RenderString }}</p>{{ end }}
+</div>
+{{ end }}
+
+<div class="project-filter flex flex-col items-center px-6" id="{{ $uid }}">
+
+  {{ if $areas }}
+  <div class="pf-buttons" role="group" aria-label="Filter projects by research area">
+    <button type="button" class="pf-btn is-active" data-filter="all" aria-pressed="true">All</button>
+    {{ range $areas }}
+    <button type="button" class="pf-btn" data-filter="{{ urlize . }}" aria-pressed="false">{{ . }}</button>
+    {{ end }}
+  </div>
+  {{ end }}
+
+  {{ $config := dict "columns" ($block.design.columns | default 3) "len" (len $query) "fill_image" ($block.design.fill_image | default false) }}
+  {{ partial "functions/render_view" (dict "fragment" "start" "page" $block "item" . "view" "article-grid" "config" $config) }}
+  {{ range $index, $item := $query }}
+    {{ $slugs := slice }}
+    {{ range $item.Params.research_areas }}{{ $slugs = $slugs | append (urlize .) }}{{ end }}
+    <div class="pf-item" data-areas="{{ delimit $slugs " " }}">
+      {{ partial "functions/render_view" (dict "page" $block "item" $item "view" "article-grid" "index" $index "config" $config) }}
+    </div>
+  {{ end }}
+  {{ partial "functions/render_view" (dict "fragment" "end" "page" $block "item" . "view" "article-grid") }}
+
+  <p class="pf-empty" hidden>No projects in this area yet.</p>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById({{ $uid }});
+  if (!root) return;
+  var buttons = root.querySelectorAll('.pf-btn');
+  var items = root.querySelectorAll('.pf-item');
+  var empty = root.querySelector('.pf-empty');
+
+  function apply(filter) {
+    var shown = 0;
+    items.forEach(function (el) {
+      var areas = (el.getAttribute('data-areas') || '').split(' ');
+      var show = filter === 'all' || areas.indexOf(filter) !== -1;
+      el.hidden = !show;
+      if (show) shown++;
+    });
+    buttons.forEach(function (b) {
+      var active = b.getAttribute('data-filter') === filter;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    if (empty) empty.hidden = shown > 0;
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      apply(f);
+      // Keep the choice in the URL so a filtered view can be linked to (e.g. /projects/#computational-modeling)
+      history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f);
+    });
+  });
+
+  // Open a filtered view from the URL hash, if it matches an area
+  var initial = decodeURIComponent(location.hash.replace('#', ''));
+  if (initial && root.querySelector('.pf-btn[data-filter="' + initial + '"]')) apply(initial);
+})();
+</script>

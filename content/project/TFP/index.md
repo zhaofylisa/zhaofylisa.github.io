@@ -9,8 +9,8 @@ authors:
   - Sam Tilsen
 
 share: false
-date: '2025-03-29T00:00:00Z'
-# doi: ''
+date: '2026-07-17T00:00:00Z'
+doi: '10.1016/j.wocn.2026.101519'
 
 # Schedule page publish date (NOT publication's date).
 # publishDate: '2017-01-01T00:00:00Z'
@@ -21,7 +21,7 @@ date: '2025-03-29T00:00:00Z'
 # publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-# publication: In *LabPhon 19*
+publication: In *Journal of Phonetics*
 # publication_short: In *ICW*
 
 # abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
@@ -29,8 +29,12 @@ date: '2025-03-29T00:00:00Z'
 # Summary. An optional shortened abstract.
 # summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
 
+# Research areas: drive the filter buttons on the Research page (a project can have several)
+research_areas:
+  - Speech motor control
+
 tags:
-  - Temporal auditory feedback perturbation
+  - Auditory feedback
   - Speech timing
   - Motor control
   
@@ -74,6 +78,8 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 ---
+
+<sup> - <strong>Fengyue Lisa Zhao</strong> & Sam Tilsen (2026). Unpredictable temporal feedback perturbation dissociates mismatch detection from correction. <em>Journal of Phonetics</em>, 118, 101519. <a href="https://doi.org/10.1016/j.wocn.2026.101519">doi:10.1016/j.wocn.2026.101519</a> </sup>
 
 This study investigates the online response of the speech motor control system to temporally perturbed auditory feedback using a novel **Unpredictable Temporal Feedback Perturbation (UTFP)** paradigm. Unlike Adaptive Temporal Feedback Perturbation (ATFP), in which predictable perturbations induce adaptation over repeated trials, UTFP applies brief temporal perturbations at random times on random trials to isolate the immediate, online response of the system. 
 

@@ -2,21 +2,49 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tones | Fengyue Lisa Zhao</title>
-    <link>https://example.com/tags/tones/</link>
-      <atom:link href="https://example.com/tags/tones/index.xml" rel="self" type="application/rss+xml" />
+    <link>http://localhost:1313/tags/tones/</link>
+      <atom:link href="http://localhost:1313/tags/tones/index.xml" rel="self" type="application/rss+xml" />
     <description>Tones</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 04 May 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://example.com/media/icon_hu_88080d99dd003e3b.png</url>
+      <url>http://localhost:1313/media/icon_hu_88080d99dd003e3b.png</url>
       <title>Tones</title>
-      <link>https://example.com/tags/tones/</link>
+      <link>http://localhost:1313/tags/tones/</link>
     </image>
     
     <item>
+      <title>Temporal and Articulatory Adjustments under Degraded Auditory Feedback in Mandarin Tone Production</title>
+      <link>http://localhost:1313/project/maskingarticulation/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/maskingarticulation/</guid>
+      <description>&lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
+&lt;p&gt;This study investigated whether degraded auditory feedback results in temporal and articulatory adjustments in Mandarin tone production.&lt;/p&gt;
+&lt;h2 id=&#34;method&#34;&gt;Method&lt;/h2&gt;
+&lt;p&gt;Facial video and ultrasound tongue imaging were used to track articulatory movements. Five native Mandarin speakers produced syllables with different tones under normal and noise-masked feedback.&lt;/p&gt;
+&lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
+&lt;p&gt;Noise generally lengthened syllable duration, with the largest increase in Tone 3 and effects varying across syllable positions. Articulatory responses were less uniform: all speakers showed feedback condition differences, but the magnitude and direction of adjustment varied across articulators and speakers. Lip aperture showed the most consistent increase in movement, whereas tongue responses were more variable. Tone further conditioned the response, but tone-related articulatory changes were largely speaker-specific. These findings suggest that hyperarticulation involves complex articulatory adjustments shaped jointly by phonological structure and individual articulatory strategies, rather than a monolithic alteration of speech.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Tone–Segment Timing under Auditory Feedback Masking in L1 and Heritage Mandarin Speakers</title>
+      <link>http://localhost:1313/project/maskingtonetiming/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/maskingtonetiming/</guid>
+      <description>&lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
+&lt;p&gt;Auditory feedback is central to speech motor control, but its role in the temporal coordination of tonal and segmental articulation remains unclear.&lt;/p&gt;
+&lt;h2 id=&#34;method&#34;&gt;Method&lt;/h2&gt;
+&lt;p&gt;This study examines tone–segment timing in 10 L1 and 5 heritage Mandarin speakers under normal and noise-masked auditory feedback.&lt;/p&gt;
+&lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
+&lt;p&gt;Bayesian distributional regression models showed that tone-onset-to-syllable-onset coordination was the most stable temporal relationship. Noise masking reduced temporal variability for L1 speakers, consistent with increased reliance on internal (or predictive) feedback control, but had little effect on heritage speakers. These findings provide evidence that auditory feedback contributes to the stability of tone–segment timing, and that the ability to rely on internal feedback when external feedback is degraded depends on language experience.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Laryngeal Elevation in Native and Non-native Lexical Tone Production</title>
-      <link>https://example.com/project/ultrasoundtones/</link>
+      <link>http://localhost:1313/project/ultrasoundtones/</link>
       <pubDate>Mon, 04 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://example.com/project/ultrasoundtones/</guid>
+      <guid>http://localhost:1313/project/ultrasoundtones/</guid>
       <description>&lt;p&gt;&lt;sup&gt; - &lt;strong&gt;Fengyue Lisa Zhao&lt;/strong&gt;, Sam Tilsen, &amp;amp; Mark Tiede. Laryngeal elevation in native and non-native lexical tone production. 190th Meeting of the Acoustical Society of America. May 11 – 15, 2026. Philadelphia, PA, USA. &lt;/sup&gt;&lt;/p&gt;
 &lt;p&gt;&lt;sup&gt; - &lt;strong&gt;Fengyue Lisa Zhao&lt;/strong&gt;, Sam Tilsen, &amp;amp; Mark Tiede. Laryngeal elevation in native and non-native lexical tone production. LabPhon 20. June 26 – 28, 2026. Montréal, Québec, Canada. &lt;/sup&gt;&lt;/p&gt;
 &lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
@@ -24,17 +52,17 @@
 &lt;h2 id=&#34;method&#34;&gt;Method&lt;/h2&gt;
 &lt;p&gt;Four participants were tested: two speakers of languages without lexical tone and two native Mandarin speakers. The non-native speakers were phonetically trained and produced Mandarin tones on the basis of standard numeral representations. The ultrasound probe was held by the participant at the right thyroid lamina in a coronal orientation to capture vertical laryngeal movement, following the protocol in [1, 3, 4]. Synchronized audio and laryngeal ultrasound (with a standard clinical convex probe, 90-100 fps) were recorded simultaneously. All participants completed blocks of high-to-low (HL) and low-to-high (LH) pitch sweeps along with repetitions of four Mandarin tones in the syllable ma. Two approaches were used to infer laryngeal elevation from ultrasound images: (i) image pixel intensity centroid, and (ii) weighted sum of pixel intensity sampled on a semipolar image grid, with weights from averages of lasso regressions predicting f0.  Figure 1 shows representative frames from an HL sweep, along with f0 and intensity centroid, confirming that changes in intensity centroid values reflect f0 movement in sweeps. Figure 2 shows example f0 trajectories and laryngeal-elevation traces from the lasso-based method for one native and one non-native male speaker. The lasso-based method was found to effectively identify image regions most predictive of f0, reducing noise from irrelevant portions of the ultrasound field.&lt;/p&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/ultrasoundTones/method.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/ultrasoundTones/method.png&#34;/&gt;
   &lt;figcaption&gt;Figure 1. Two laryngeal ultrasound frames an HL pitch sweep. Changes in intensity centroid values (red) reflect f0 movement (black).&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/ultrasoundTones/method2.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/ultrasoundTones/method2.png&#34;/&gt;
   &lt;figcaption&gt;Figure 2. Example f0 trajectories and elevation index values from lasso-based method for a native (S03) and a non-native (S04) speaker. Horizontal bars at the top show durational differences between tones.&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
 &lt;p&gt;Preliminary analyses with both measures replicate the general pattern reported in [1]: larynx elevation is positively correlated with f0 across tasks. Figure 3a presents correlation coefficients between the centroid-based laryngeal elevation measure and f0 for each participant. The two female speakers showed higher correlations than the two male speakers, a pattern opposite to that reported in [1]. Crucially, Figure 3b compares correlations between sweeps and tones. Native speakers show stronger correlations between laryngeal elevation and f0 in sweeps than in tones, whereas non-native speakers show either weaker or the opposite effect. Under the assumption that the elevation-f0 correlation for sweeps provides a reference value for utilization of laryngeal elevation, the greater reduction in correlation from sweeps to tones observed in native vs. non-native speakers indicates that in the course of learning native speakers of tone languages may come to rely less on extrinsic laryngeal elevation and more on intrinsic muscle activity (e.g., cricothyroid manipulation) to produce tones than their non-native counterparts. Overall, these findings support a role for laryngeal elevation in tone production, while also motivating a broader hypothesis: speech learning may involve a shift in synergistic organization across articulatory mechanisms. This hypothesis can be tested in future work with larger samples.&lt;/p&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/ultrasoundTones/result.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/ultrasoundTones/result.png&#34;/&gt;
   &lt;figcaption&gt;Figure 3. (a) Correlation between laryngeal elevation (centroid-based) and f0 for each participant across sweeps and tones. 
   (b) Difference in correlations between sweeps and tones; positive values indicate a greater correlation in weeps than in tones.
   &lt;/figcaption&gt;
@@ -49,28 +77,28 @@
     
     <item>
       <title>Distributional Learning Across Contexts: Learning Cantonese Tones in Naturalistic Speech</title>
-      <link>https://example.com/project/dl/</link>
+      <link>http://localhost:1313/project/dl/</link>
       <pubDate>Mon, 30 Dec 2024 00:00:00 +0000</pubDate>
-      <guid>https://example.com/project/dl/</guid>
-      <description>&lt;p&gt;&lt;sup&gt; - &lt;strong&gt;Fengyue Lisa Zhao&lt;/strong&gt;, Jennifer Kuo. The Role of Contextual Variation in Learning Cantonese Tones from Naturalistic Speech. Proc. Interspeech 2025, 4453-4457, doi:10.21437/Interspeech.2025-1876 &lt;/sup&gt;&lt;/p&gt;
+      <guid>http://localhost:1313/project/dl/</guid>
+      <description>&lt;p&gt;&lt;sup&gt; - &lt;strong&gt;Fengyue Lisa Zhao&lt;/strong&gt;, Jennifer Kuo. The Role of Contextual Variation in Learning Cantonese Tones from Naturalistic Speech. Proc. Interspeech 2025, 4453-4457, &lt;a href=&#34;https://doi.org/10.21437/Interspeech.2025-1876&#34;&gt;doi:10.21437/Interspeech.2025-1876&lt;/a&gt; &lt;/sup&gt;&lt;/p&gt;
 &lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
 &lt;p&gt;Infants initially discriminate most sound contrasts but quickly attune to those of their native language. This raises the question: how do infants identify the relevant acoustic dimensions for learning phonetic categories? The distributional learning account proposes that infants track the distribution of sounds, and identify acoustic dimensions as contrastive if their distribution has two or more distinct peaks (i.e. multimodal distributions) [1]. However, while multimodality appear in controlled experiments, they are rarely found in naturalistic, highly variable speech, suggesting that multimodality is not a reliable way to identify contrastive dimensions [2]. Recent work comparing languages with/without vowel length contrasts suggests that even without multimodality, contrastive dimensions show more contextual variability: when a dimension is contrastive, the shape of its distribution will vary more across contexts [3]. The distributional learning across contexts hypothesis proposes that infants utilize this contextual variability to distinguish phonetic categories. This study tests this hypothesis by examining Hong Kong Cantonese tones, exploring whether ease of acquiring different tonal contrasts is linked to their contextual variability in distribution shape. Cantonese serves as a valuable test case due to the overlapping acoustic distributions between its six tones: high-level (T1), high-rising (T2), mid-level (T3), low-falling (T4), low-rising (T5), and low-level (T6).&lt;/p&gt;
 &lt;h2 id=&#34;method&#34;&gt;Method&lt;/h2&gt;
 &lt;p&gt;We analyzed the Multi-ethnic Hong Kong Cantonese Corpus (MeHKCC) [4], which consists naturalistic speech recordings from 24 native Cantonese female speakers. 65,106 monosyllabic and disyllabic content words were extracted. Pairwise F0 contour comparisons showed varying acoustic overlap among tones, except for the phonetically distinct T1 (e.g., distinct pair: T1T4, overlapping pairs: T3T5, T2T5; see Fig.1). Based on acoustic overlap and documented acquisition difficulty [5], tone pairs were categorized into: (1) Easy pairs, which are phonetically distinct and easy to learn (e.g., T1T4); (2) Hard pairs, which are acoustically overlapping but learnable (e.g., T3T5); and (3) Merger pairs, which are acoustically overlapping and challenging to learn (e.g., T2T5). We predict that contextual variability in distribution shapes aligns with developmental acquisition patterns, with Easy contrasts showing the most separation and variability, followed by Hard and Merger pairs. Although Hard and Merger pairs both show acoustic overlap, we predict that Hard pairs are more learnable due to the greater contextual variability in their distributional shapes.&lt;/p&gt;
 &lt;p&gt;To test this, nine F0 landmarks (mean, median, variance, max-min, onset, 25%, 75%, offset, duration) were extracted, and t-distributed stochastic neighbor embedding (t-SNE) was used to reduce these dimensions to a 2D space. Distributional differences were quantified using Earth Mover’s Distance (EMD) for pairwise tone comparisons across contexts. Contexts were defined as combinations of (1) neighboring sounds (e.g., stops, fricatives, nasals), (2) syllable position in a word (i.e., first or second syllable in a word), and (3) prosodic position (i.e., utterance-initial, -medial or -final).&lt;/p&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/DL/fig1.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/DL/fig1.png&#34;/&gt;
   &lt;figcaption&gt;Figure 1. Pairwise F0 contours for three example tone pairs from a female speaker, with mean and 95% confidence intervals, time-normalized. (A) T1T4 shows clear phonetic distinction, while (B) T3T5 and (C) T2T5 exhibit varying degrees of overlap.&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
 &lt;p&gt;Analyses were conducted for all tone pairs, with T1T4 (Easy), T3T5 (Hard), and T2T5 (Merger) selected for illustration. Fig. 2 shows the frequency distribution of the Hard tone pair T3T5 after dimensionality reduction. While tone pairs show unimodal distribution when pooled across contexts (Panel A), they show different distribution shapes across specific contexts (Panel B shows two illustrative contexts). Figure 3 presents a boxplot of EMD for the three tone pairs, where each data point represents the pairwise EMD of two tones within a single context. Higher mean EMD values indicate greater distributional separation in general, while higher variance across contexts reflects greater contextual variability. Across four EMD metrics—mean, median, variance, and maximum—Easy pairs consistently show the highest values, followed by Hard pairs, and then Merger pairs (values provided in Fig. 3). This hierarchy aligns with developmental acquisition patterns: tones with greater separation and contextual variability are learned more readily than tones with lower values. Analyses of all 15 tone pairs reveal similar trends, with more nuanced interactions between distributional learning across contexts and acoustic realizations.&lt;/p&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/DL/fig2.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/DL/fig2.png&#34;/&gt;
   &lt;figcaption&gt;Figure 2. (A) The overall frequency distribution of the Hard tone pair T3T5 along a reduced 2D space shows a unimodal distribution, despite T3 and T5 being contrastive tones. (B) Frequency distributions for the same tone pair across two specific contexts reveal different distributional shapes. Context 2 (e.g., nasal onsets without codas, second syllable, utterance-medial) exhibits greater separability (EMD = 78.3) compared to Context 1 (EMD = 12.2). Even though the overall frequency distribution is unimodal, we can see differently shaped distributions across context.
   &lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;figure&gt;
-  &lt;img src=&#34;https://example.com/uploads/DL/fig3.png&#34;/&gt;
+  &lt;img src=&#34;http://localhost:1313/uploads/DL/fig3.png&#34;/&gt;
   &lt;figcaption&gt;Figure 3. Earth Mover’s Distance (EMD) distributions for three tone pair categories: Easy (T1T4), Hard (T3T5), and Merger (T2T5). Each data point represents the pairwise EMD between two tones within a specific context. Panel A illustrates a context with the greatest separability, while Panel B shows a context with the lowest separability. Lowest values for four EMD metrics (mean, median, variance, and maximum) were bolded.
   &lt;/figcaption&gt;
 &lt;/figure&gt;

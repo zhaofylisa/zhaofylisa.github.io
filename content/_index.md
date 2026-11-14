@@ -95,14 +95,17 @@ sections:
     id: papers
     content:
       title: Selected Projects
+      # Number of featured projects to show (0 = all)
+      count: 6
       filters:
         folders:
           - project
         featured_only: true
     design:
       view: article-grid
+      fill_image: false
       # view: citation
-      columns: 4
+      columns: 3
       # Reduce spacing
       # spacing:
       #   padding: ['0', '0', '0', '0']
