@@ -239,3 +239,18 @@ p.line-clamp-3 {
 article main > .prose {
   max-width: 48rem;
 }
+
+/* Publisher copyright notices (e.g. ASA), on project pages and the Publications page */
+.copyright-notice,
+.pubs-notice {
+  font-size: 0.8rem !important;
+  line-height: 1.5;
+  color: #6b7280;
+  border-left: 3px solid #F3E1E2;
+  padding-left: 0.75rem;
+}
+.pubs-notice { margin: 0.5rem 0 0; }
+.pubs-notice a { color: #893F45; text-decoration: underline; }
+.dark .copyright-notice,
+.dark .pubs-notice { color: #9ca3af; border-left-color: rgba(215, 161, 163, 0.35); }
+.dark .pubs-notice a { color: #D7A1A3; }

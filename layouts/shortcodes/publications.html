@@ -16,14 +16,16 @@
             <span class="pubs-title">{{ .title | markdownify }}</span>.
             {{ .venue | markdownify }}.{{ if .talk }} <span class="pubs-talk">(Talk)</span>{{ end }}
           </p>
-          {{ if or .doi .url .preprint $proj }}
+          {{ if or .doi .url .preprint .pdf $proj }}
           <div class="pubs-links">
             {{ with .doi }}<a class="pubs-btn" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">pub page</a>
             {{ else }}{{ with .url }}<a class="pubs-btn" href="{{ . }}" target="_blank" rel="noopener">pub page</a>{{ end }}{{ end }}
+            {{ with .pdf }}<a class="pubs-btn" href="{{ . | relURL }}" target="_blank" rel="noopener">pdf</a>{{ end }}
             {{ with .preprint }}<a class="pubs-btn" href="{{ . | relURL }}" target="_blank" rel="noopener">preprint</a>{{ end }}
             {{ with $proj }}<a class="pubs-btn" href="{{ .RelPermalink }}">project</a>{{ end }}
           </div>
           {{ end }}
+          {{ with .notice }}<p class="pubs-notice">{{ . | markdownify }}</p>{{ end }}
         </div>
       </li>
     {{ end }}

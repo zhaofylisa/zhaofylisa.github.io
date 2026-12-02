@@ -10,11 +10,21 @@
 #   doi:      DOI only (no https://doi.org/) -> [pub page] button
 #   url:      publisher page if there is no DOI -> [pub page] button
 #   preprint: link or site path (e.g. /uploads/DL/DL.pdf) -> [preprint] button
+#   pdf:      published version hosted here (when the publisher allows) -> [pdf] button
+#   notice:   copyright/permission notice shown under the entry (required by some publishers, e.g. ASA)
 #   project:  project folder name under content/project/ -> [project] button
 
 sections:
   - heading: Peer-reviewed publications
     entries:
+      - year: 2026
+        authors: Chloe Dokyung Kwon & Fengyue Lisa Zhao
+        title: "Temporal localization of morphologically conditioned stop categories in Korean: A computational approach"
+        venue: "*Proceedings of Meetings on Acoustics*, 61, 022003"
+        doi: 10.1121/2.0002357
+        pdf: /uploads/koreanStops/Kwon_Zhao_2026_POMA.pdf
+        project: koreanStops
+
       - year: 2026
         authors: Fengyue Lisa Zhao & Sam Tilsen
         title: Unpredictable temporal feedback perturbation dissociates mismatch detection from correction
